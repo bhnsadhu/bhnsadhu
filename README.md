@@ -9,9 +9,9 @@ I’m a **builder & breaker of products**. I love finding creative solutions to 
 | Project | What it does | Demo |
 | --- | --- | --- |
 | [Caliper](https://github.com/bhnsadhu/caliper) | Estimates body fat from one photo without uploading it. | [Try it](https://caliper.bhanusadhu.com) |
+| [Cadence](https://github.com/bhnsadhu/cadence) | Turns your hums, taps, and snaps into a beat you can edit. | [Try it](https://cadence.bhanusadhu.com) |
 | [Kitchen](https://github.com/bhnsadhu/kitchen) | Shows which coding agents are waiting for your reply. | [View](https://kitchen.bhanusadhu.com) |
 | [ScentLens](https://github.com/bhnsadhu/scent-lens) | Matches a bottle photo against a catalog of 24,642 fragrances. | [Watch](https://scentlens.bhanusadhu.com) |
-| [Replay](https://github.com/bhnsadhu/replay) | Turns your TV into a music quiz and your phone into a buzzer. | [Play](https://replay.bhanusadhu.com) |
 | [Cambio](https://github.com/bhnsadhu/cambio) | Pits you against friends or bots in a memory card game. | [Play](https://cambio.bhanusadhu.com) |
 
 [Explore all my projects](https://bhanusadhu.com/#fan)
