@@ -64,7 +64,7 @@
 
 ## Let's Connect
 
-Open to opportunities in **Product & Software**.
+I’m open to opportunities in **Product & Software**. Whether you want to talk through an idea or just say hi, [let’s chat over coffee](https://cal.com/bhnsadhu).
 
 [![Website](https://img.shields.io/badge/Website-881337?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bhanusadhu.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyIi8%2BPHBhdGggZD0iTTIgOGg0djE0SDJ6bTcgMGg0djJjMy00IDktMyA5IDN2OWgtNHYtOGMwLTQtNS00LTUgMHY4SDl6Ii8%2BPC9nPjwvc3ZnPg==)](https://www.linkedin.com/in/bhanusadhu)
