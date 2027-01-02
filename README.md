@@ -1,6 +1,6 @@
 # Hey, I’m Bhanu 👋
 
-I study **Computer Science + Economics** at the University of Illinois Urbana-Champaign, with minors in Statistics and Advertising. On campus, I’m VP at Product Space and a Replit Campus Ambassador.
+I study **Computer Science + Economics** at the University of Illinois Urbana-Champaign, with minors in Statistics and Advertising.
 
 I’m a **builder & breaker of products**. I love finding creative solutions to everyday problems, bringing new ideas to life, and picking apart the products I use to figure out how I’d make them better.
 
