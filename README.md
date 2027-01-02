@@ -1,4 +1,4 @@
-# Hey, I’m Bhanu 👋
+# Hey, I’m Bhanu 👋🏼
 
 I study **Computer Science + Economics** at the University of Illinois Urbana-Champaign, with minors in Statistics and Advertising.
 
