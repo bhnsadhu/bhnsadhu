@@ -28,7 +28,9 @@ I’m a **builder & breaker of products**. I love finding creative solutions to 
 
 ## Let’s connect
 
-I’m open to opportunities in **Product & Software**. Whether you want to talk through an idea, trade movie recs, or just say hi, [let’s chat over coffee](https://cal.com/bhnsadhu).
+I’m open to opportunities in **Product & Software** and always happy to connect, online or in person.
+
+Want to talk through an idea, trade movie recs, or just say hi? [Let’s set up a call](https://cal.com/bhnsadhu).
 
 [Portfolio](https://bhanusadhu.com) · [LinkedIn](https://www.linkedin.com/in/bhanusadhu/) · [Email](mailto:sadhubhanu07@gmail.com)
 
