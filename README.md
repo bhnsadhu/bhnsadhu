@@ -30,7 +30,7 @@ I’m a **builder & breaker of products**. I love finding creative solutions to 
 
 I’m open to opportunities in **Product & Software** and always happy to connect, online or in person.
 
-Feel free to [book a coffee chat](https://cal.com/bhnsadhu) to talk through an idea, trade movie recs, or just say hi.
+Feel free to [book a coffee chat](https://cal.com/bhnsadhu/1-1-coffee-chat) to talk through an idea, trade movie recs, or just say hi.
 
 [Portfolio](https://bhanusadhu.com) · [LinkedIn](https://www.linkedin.com/in/bhanusadhu/) · [Email](mailto:sadhubhanu07@gmail.com)
 
